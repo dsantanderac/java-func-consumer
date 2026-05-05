@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "java",
+    "MAIL_HOST": "sandbox.smtp.mailtrap.io",
+    "MAIL_PORT": "2525",
+    "MAIL_USERNAME": "41a3a273d0c254",
+    "MAIL_PASSWORD": "c2f8727bcb8a50",
+    "MAIL_FROM": "from@example.com"
+  }
+}
